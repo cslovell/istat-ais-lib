@@ -1,0 +1,10 @@
+README.md
+setup.py
+istatais/__init__.py
+istatais/core.py
+istatais/viz.py
+istatais.egg-info/PKG-INFO
+istatais.egg-info/SOURCES.txt
+istatais.egg-info/dependency_links.txt
+istatais.egg-info/requires.txt
+istatais.egg-info/top_level.txt

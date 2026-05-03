@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: istatais
+Version: 0.1.0
+Summary: Ais ISTAT wrapper functions
+Author: ['Francesco Amato', 'ISTAT']
+Author-email: framato@istat.it
+Requires-Dist: pandas>=1.5.0
+Requires-Dist: numpy>=1.22.0
+Provides-Extra: viz
+Requires-Dist: folium>=0.14.0; extra == "viz"
+Requires-Dist: matplotlib>=3.7.0; extra == "viz"
+Requires-Dist: ipython>=8.0.0; extra == "viz"
+Requires-Dist: requests>=2.28.0; extra == "viz"
+Requires-Dist: h3<4.0.0,>=3.7.0; extra == "viz"
+Dynamic: author
+Dynamic: author-email
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: summary
